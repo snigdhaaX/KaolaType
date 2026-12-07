@@ -1,0 +1,6 @@
+{
+  "name": "KaolaType — Victorian Typewriter Speed Test",
+  "description": "An offline-first, single-file Victorian typewriter office typing speed test with live keystroke telemetry, synthesized Web Audio clicks, reactive emoji caret, weak-word training, and ghost racer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
